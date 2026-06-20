@@ -1,0 +1,11 @@
+pandas
+pydantic
+python-dotenv
+
+google-generativeai
+anthropic
+
+pillow
+opencv-python
+
+tqdm

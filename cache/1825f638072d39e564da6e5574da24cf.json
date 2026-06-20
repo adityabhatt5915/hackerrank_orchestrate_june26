@@ -1,0 +1,15 @@
+{
+  "object_type": "car",
+  "issue_type": "dent",
+  "object_part": "trunk",
+  "severity": "high",
+  "supporting_images": [
+    "img_1.jpg"
+  ],
+  "risk_flags": [
+    "multiple_severe_damages_visible",
+    "claim_discrepancy",
+    "no_evidence_for_claimed_damage"
+  ],
+  "confidence": 0.95
+}
